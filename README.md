@@ -151,7 +151,7 @@ helm version
 ### **Step 1: Clone Repository**
 
 ```bash
-git clone https://github.com/LondheShubham153/retail-store-sample-app.git
+git clone https://github.com/simoncampos1022/retail-store-sample-app.git
 cd retail-store-sample-app
 git checkout gitops
 ```
